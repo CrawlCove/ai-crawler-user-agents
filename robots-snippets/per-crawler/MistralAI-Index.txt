@@ -1,0 +1,10 @@
+# MistralAI-Index (Mistral AI, AI search)
+# Indexes content for Mistral's search feature in Le Chat. Not used for model training.
+
+# Block:
+User-agent: MistralAI-Index
+Disallow: /
+
+# Or allow:
+# User-agent: MistralAI-Index
+# Allow: /

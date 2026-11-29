@@ -1,0 +1,10 @@
+# anthropic-ai (Anthropic, AI training)
+# Legacy Anthropic training token, still worth disallowing for older configs.
+
+# Block:
+User-agent: anthropic-ai
+Disallow: /
+
+# Or allow:
+# User-agent: anthropic-ai
+# Allow: /

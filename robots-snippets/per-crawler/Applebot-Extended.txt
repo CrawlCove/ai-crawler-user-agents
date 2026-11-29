@@ -1,0 +1,10 @@
+# Applebot-Extended (Apple, AI training)
+# Controls whether Applebot-crawled content trains Apple Intelligence models. Does not affect Siri/Spotlight lookups.
+
+# Block:
+User-agent: Applebot-Extended
+Disallow: /
+
+# Or allow:
+# User-agent: Applebot-Extended
+# Allow: /

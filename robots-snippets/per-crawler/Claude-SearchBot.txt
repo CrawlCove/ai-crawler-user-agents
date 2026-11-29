@@ -1,0 +1,10 @@
+# Claude-SearchBot (Anthropic, AI search)
+# Indexes pages so Claude can cite them in answers.
+
+# Block:
+User-agent: Claude-SearchBot
+Disallow: /
+
+# Or allow:
+# User-agent: Claude-SearchBot
+# Allow: /

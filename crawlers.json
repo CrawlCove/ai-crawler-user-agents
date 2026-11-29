@@ -1,0 +1,214 @@
+{
+    "last_checked": "2026-11-12",
+    "source": "https://crawlcove.com/ai-crawler-user-agents",
+    "crawlers": [
+        {
+            "token": "GPTBot",
+            "operator": "OpenAI",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Crawls the web to train OpenAI foundation models (ChatGPT).",
+            "docs": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+            "token": "OAI-SearchBot",
+            "operator": "OpenAI",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Indexes pages to surface and link them in ChatGPT search. Not used for training.",
+            "docs": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+            "token": "ChatGPT-User",
+            "operator": "OpenAI",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches a page live when a ChatGPT user asks about it. Not used for training.",
+            "docs": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+            "token": "OAI-AdsBot",
+            "operator": "OpenAI",
+            "purpose": "ads",
+            "purpose_label": "Ad validation",
+            "note": "Validates the safety of web pages submitted as ads on ChatGPT. Does not train models or affect search.",
+            "docs": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+            "token": "ClaudeBot",
+            "operator": "Anthropic",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Crawls the web to help train Claude models.",
+            "docs": "https://support.anthropic.com/en/articles/8896518"
+        },
+        {
+            "token": "Claude-SearchBot",
+            "operator": "Anthropic",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Indexes pages so Claude can cite them in answers.",
+            "docs": "https://support.anthropic.com/en/articles/8896518"
+        },
+        {
+            "token": "Claude-User",
+            "operator": "Anthropic",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches a page live in response to a Claude user request.",
+            "docs": "https://support.anthropic.com/en/articles/8896518"
+        },
+        {
+            "token": "anthropic-ai",
+            "operator": "Anthropic",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Legacy Anthropic training token, still worth disallowing for older configs.",
+            "docs": "https://support.anthropic.com/en/articles/8896518"
+        },
+        {
+            "token": "Google-Extended",
+            "operator": "Google",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Controls whether Google may use your content to train Gemini and to ground answers in the Gemini app and Vertex AI. Does NOT affect Google Search crawling or ranking.",
+            "docs": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+        },
+        {
+            "token": "Googlebot",
+            "operator": "Google",
+            "purpose": "engine",
+            "purpose_label": "Search engine",
+            "note": "The classic Google Search crawler, shown for reference so you can see AI vs. Search access side by side.",
+            "docs": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+        },
+        {
+            "token": "Bingbot",
+            "operator": "Microsoft",
+            "purpose": "engine",
+            "purpose_label": "Search engine",
+            "note": "The Bing Search crawler, and the way a site gets into Bing and therefore into Microsoft Copilot answers, which draw on the Bing index. Copilot has no separate AI crawler, so blocking Bingbot removes you from both.",
+            "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
+        },
+        {
+            "token": "PerplexityBot",
+            "operator": "Perplexity",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Indexes pages to cite them in Perplexity answers.",
+            "docs": "https://docs.perplexity.ai/guides/bots"
+        },
+        {
+            "token": "Perplexity-User",
+            "operator": "Perplexity",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches a page live when a Perplexity user requests it.",
+            "docs": "https://docs.perplexity.ai/guides/bots"
+        },
+        {
+            "token": "Applebot-Extended",
+            "operator": "Apple",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Controls whether Applebot-crawled content trains Apple Intelligence models. Does not affect Siri/Spotlight lookups.",
+            "docs": "https://support.apple.com/en-us/119829"
+        },
+        {
+            "token": "Meta-ExternalAgent",
+            "operator": "Meta",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Crawls the web to train Meta AI / Llama models.",
+            "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+        },
+        {
+            "token": "Meta-ExternalFetcher",
+            "operator": "Meta",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches an individual link live when a Meta AI user asks about it. Not used for training.",
+            "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+        },
+        {
+            "token": "Amazonbot",
+            "operator": "Amazon",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Crawls to improve Amazon products and services; Amazon says it may be used to train Amazon AI models.",
+            "docs": "https://developer.amazon.com/amazonbot"
+        },
+        {
+            "token": "Amzn-SearchBot",
+            "operator": "Amazon",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Makes pages eligible for Amazon search experiences such as Alexa. Not used for AI training. If robots.txt does not name it, it follows the rules you give other search bots.",
+            "docs": "https://developer.amazon.com/amazonbot"
+        },
+        {
+            "token": "Amzn-User",
+            "operator": "Amazon",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches a page live to answer an Alexa user's question. Not used for training; Amazon says it may not follow every robots.txt rule.",
+            "docs": "https://developer.amazon.com/amazonbot"
+        },
+        {
+            "token": "Bytespider",
+            "operator": "ByteDance (TikTok)",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Aggressive crawler collecting data for ByteDance AI models.",
+            "docs": null
+        },
+        {
+            "token": "CCBot",
+            "operator": "Common Crawl",
+            "purpose": "dataset",
+            "purpose_label": "AI dataset",
+            "note": "Builds the open Common Crawl dataset that trains many LLMs. Blocking it removes you from a widely-reused corpus.",
+            "docs": "https://commoncrawl.org/ccbot"
+        },
+        {
+            "token": "DuckAssistBot",
+            "operator": "DuckDuckGo",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Fetches pages for DuckDuckGo's AI-assisted answers.",
+            "docs": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/"
+        },
+        {
+            "token": "MistralAI-Training",
+            "operator": "Mistral AI",
+            "purpose": "training",
+            "purpose_label": "AI training",
+            "note": "Crawls the web to build datasets for training Mistral's generative AI models.",
+            "docs": "https://docs.mistral.ai/robots"
+        },
+        {
+            "token": "MistralAI-Index",
+            "operator": "Mistral AI",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Indexes content for Mistral's search feature in Le Chat. Not used for model training.",
+            "docs": "https://docs.mistral.ai/robots"
+        },
+        {
+            "token": "MistralAI-User",
+            "operator": "Mistral AI",
+            "purpose": "user",
+            "purpose_label": "User-triggered",
+            "note": "Fetches a page live when a Le Chat user asks about it. Not used for training or indexing.",
+            "docs": "https://docs.mistral.ai/robots"
+        },
+        {
+            "token": "YouBot",
+            "operator": "You.com",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Crawls and indexes pages for You.com's AI-powered search engine and summaries.",
+            "docs": "https://docs.you.com/youbot"
+        }
+    ]
+}

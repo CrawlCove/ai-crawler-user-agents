@@ -1,0 +1,10 @@
+# Meta-ExternalAgent (Meta, AI training)
+# Crawls the web to train Meta AI / Llama models.
+
+# Block:
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Or allow:
+# User-agent: Meta-ExternalAgent
+# Allow: /

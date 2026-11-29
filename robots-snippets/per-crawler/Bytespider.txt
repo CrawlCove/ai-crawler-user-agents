@@ -1,0 +1,10 @@
+# Bytespider (ByteDance (TikTok), AI training)
+# Aggressive crawler collecting data for ByteDance AI models.
+
+# Block:
+User-agent: Bytespider
+Disallow: /
+
+# Or allow:
+# User-agent: Bytespider
+# Allow: /

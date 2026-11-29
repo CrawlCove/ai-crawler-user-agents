@@ -1,0 +1,10 @@
+# Meta-ExternalFetcher (Meta, User-triggered)
+# Fetches an individual link live when a Meta AI user asks about it. Not used for training.
+
+# Block:
+User-agent: Meta-ExternalFetcher
+Disallow: /
+
+# Or allow:
+# User-agent: Meta-ExternalFetcher
+# Allow: /

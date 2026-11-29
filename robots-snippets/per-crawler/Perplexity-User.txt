@@ -1,0 +1,10 @@
+# Perplexity-User (Perplexity, User-triggered)
+# Fetches a page live when a Perplexity user requests it.
+
+# Block:
+User-agent: Perplexity-User
+Disallow: /
+
+# Or allow:
+# User-agent: Perplexity-User
+# Allow: /

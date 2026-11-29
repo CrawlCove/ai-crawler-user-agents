@@ -1,0 +1,10 @@
+# YouBot (You.com, AI search)
+# Crawls and indexes pages for You.com's AI-powered search engine and summaries.
+
+# Block:
+User-agent: YouBot
+Disallow: /
+
+# Or allow:
+# User-agent: YouBot
+# Allow: /

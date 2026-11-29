@@ -1,0 +1,10 @@
+# Claude-User (Anthropic, User-triggered)
+# Fetches a page live in response to a Claude user request.
+
+# Block:
+User-agent: Claude-User
+Disallow: /
+
+# Or allow:
+# User-agent: Claude-User
+# Allow: /

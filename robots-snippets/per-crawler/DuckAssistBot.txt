@@ -1,0 +1,10 @@
+# DuckAssistBot (DuckDuckGo, AI search)
+# Fetches pages for DuckDuckGo's AI-assisted answers.
+
+# Block:
+User-agent: DuckAssistBot
+Disallow: /
+
+# Or allow:
+# User-agent: DuckAssistBot
+# Allow: /

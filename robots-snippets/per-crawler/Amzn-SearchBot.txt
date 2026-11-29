@@ -1,0 +1,10 @@
+# Amzn-SearchBot (Amazon, AI search)
+# Makes pages eligible for Amazon search experiences such as Alexa. Not used for AI training. If robots.txt does not name it, it follows the rules you give other search bots.
+
+# Block:
+User-agent: Amzn-SearchBot
+Disallow: /
+
+# Or allow:
+# User-agent: Amzn-SearchBot
+# Allow: /

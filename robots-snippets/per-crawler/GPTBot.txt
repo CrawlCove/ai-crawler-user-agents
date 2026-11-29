@@ -1,0 +1,10 @@
+# GPTBot (OpenAI, AI training)
+# Crawls the web to train OpenAI foundation models (ChatGPT).
+
+# Block:
+User-agent: GPTBot
+Disallow: /
+
+# Or allow:
+# User-agent: GPTBot
+# Allow: /

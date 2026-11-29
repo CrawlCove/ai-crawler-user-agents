@@ -1,0 +1,10 @@
+# MistralAI-Training (Mistral AI, AI training)
+# Crawls the web to build datasets for training Mistral's generative AI models.
+
+# Block:
+User-agent: MistralAI-Training
+Disallow: /
+
+# Or allow:
+# User-agent: MistralAI-Training
+# Allow: /

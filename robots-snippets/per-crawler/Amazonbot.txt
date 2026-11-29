@@ -1,0 +1,10 @@
+# Amazonbot (Amazon, AI training)
+# Crawls to improve Amazon products and services; Amazon says it may be used to train Amazon AI models.
+
+# Block:
+User-agent: Amazonbot
+Disallow: /
+
+# Or allow:
+# User-agent: Amazonbot
+# Allow: /

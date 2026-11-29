@@ -1,0 +1,10 @@
+# ClaudeBot (Anthropic, AI training)
+# Crawls the web to help train Claude models.
+
+# Block:
+User-agent: ClaudeBot
+Disallow: /
+
+# Or allow:
+# User-agent: ClaudeBot
+# Allow: /

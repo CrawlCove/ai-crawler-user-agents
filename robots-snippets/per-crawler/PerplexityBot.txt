@@ -1,0 +1,10 @@
+# PerplexityBot (Perplexity, AI search)
+# Indexes pages to cite them in Perplexity answers.
+
+# Block:
+User-agent: PerplexityBot
+Disallow: /
+
+# Or allow:
+# User-agent: PerplexityBot
+# Allow: /

@@ -1,0 +1,10 @@
+# Google-Extended (Google, AI training)
+# Controls whether Google may use your content to train Gemini and to ground answers in the Gemini app and Vertex AI. Does NOT affect Google Search crawling or ranking.
+
+# Block:
+User-agent: Google-Extended
+Disallow: /
+
+# Or allow:
+# User-agent: Google-Extended
+# Allow: /

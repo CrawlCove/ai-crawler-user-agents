@@ -1,0 +1,10 @@
+# ChatGPT-User (OpenAI, User-triggered)
+# Fetches a page live when a ChatGPT user asks about it. Not used for training.
+
+# Block:
+User-agent: ChatGPT-User
+Disallow: /
+
+# Or allow:
+# User-agent: ChatGPT-User
+# Allow: /

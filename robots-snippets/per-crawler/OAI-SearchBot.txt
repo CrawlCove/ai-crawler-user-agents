@@ -1,0 +1,10 @@
+# OAI-SearchBot (OpenAI, AI search)
+# Indexes pages to surface and link them in ChatGPT search. Not used for training.
+
+# Block:
+User-agent: OAI-SearchBot
+Disallow: /
+
+# Or allow:
+# User-agent: OAI-SearchBot
+# Allow: /

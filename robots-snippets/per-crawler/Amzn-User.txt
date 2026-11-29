@@ -1,0 +1,10 @@
+# Amzn-User (Amazon, User-triggered)
+# Fetches a page live to answer an Alexa user's question. Not used for training; Amazon says it may not follow every robots.txt rule.
+
+# Block:
+User-agent: Amzn-User
+Disallow: /
+
+# Or allow:
+# User-agent: Amzn-User
+# Allow: /
