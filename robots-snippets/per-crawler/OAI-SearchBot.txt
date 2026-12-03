@@ -1,5 +1,5 @@
 # OAI-SearchBot (OpenAI, AI search)
-# Indexes pages to surface and link them in ChatGPT search. Not used for training.
+# Surfaces and links pages in ChatGPT search. A site that blocks it is left out of ChatGPT search answers, though it can still appear as a navigational link.
 
 # Block:
 User-agent: OAI-SearchBot

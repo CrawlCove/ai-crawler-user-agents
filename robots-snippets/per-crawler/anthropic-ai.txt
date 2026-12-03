@@ -1,5 +1,5 @@
 # anthropic-ai (Anthropic, AI training)
-# Legacy Anthropic training token, still worth disallowing for older configs.
+# Not in Anthropic's crawler documentation, which lists three bots: ClaudeBot, Claude-SearchBot and Claude-User. Kept here so the checker still reads robots.txt files that name it.
 
 # Block:
 User-agent: anthropic-ai

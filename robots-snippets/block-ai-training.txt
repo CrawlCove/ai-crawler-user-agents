@@ -1,4 +1,4 @@
-# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-11-12)
+# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-02)
 # Blocks crawlers that collect pages for AI model training and AI datasets.
 # AI search and user-triggered fetchers are not named, so they keep their normal access.
 

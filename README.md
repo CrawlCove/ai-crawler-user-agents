@@ -6,7 +6,7 @@ A maintained **list of AI crawler user agents** as JSON, with ready-made robots.
 
 Two things in one place:
 
-1. **A list of 26 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Last checked against that documentation on 2026-11-12.
+1. **A list of 27 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Last checked against that documentation on 2026-12-02.
 2. **Per-site results from a study of UK websites** (`data/uk-top-1000-2026-10.csv`): for the 1,000 most visited `.co.uk` domains, whether robots.txt allows or blocks 16 AI crawlers, what the site's firewall did when 11 of them asked for the homepage, and whether the site serves an llms.txt file.
 
 ## What was measured
@@ -37,7 +37,7 @@ Full detail: [METHOD.md](METHOD.md) and [DATA-DICTIONARY.md](DATA-DICTIONARY.md)
 | `Claude-SearchBot` | Anthropic | AI search | [docs](https://support.anthropic.com/en/articles/8896518) |
 | `Claude-User` | Anthropic | User-triggered | [docs](https://support.anthropic.com/en/articles/8896518) |
 | `anthropic-ai` | Anthropic | AI training | [docs](https://support.anthropic.com/en/articles/8896518) |
-| `Google-Extended` | Google | AI training | [docs](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers) |
+| `Google-Extended` | Google | AI training | [docs](https://developers.google.com/crawling/docs/google-extended) |
 | `Googlebot` | Google | Search engine | [docs](https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers) |
 | `Bingbot` | Microsoft | Search engine | [docs](https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0) |
 | `PerplexityBot` | Perplexity | AI search | [docs](https://docs.perplexity.ai/guides/bots) |
@@ -45,6 +45,7 @@ Full detail: [METHOD.md](METHOD.md) and [DATA-DICTIONARY.md](DATA-DICTIONARY.md)
 | `Applebot-Extended` | Apple | AI training | [docs](https://support.apple.com/en-us/119829) |
 | `Meta-ExternalAgent` | Meta | AI training | [docs](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/) |
 | `Meta-ExternalFetcher` | Meta | User-triggered | [docs](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/) |
+| `Meta-WebIndexer` | Meta | AI search | [docs](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/) |
 | `Amazonbot` | Amazon | AI training | [docs](https://developer.amazon.com/amazonbot) |
 | `Amzn-SearchBot` | Amazon | AI search | [docs](https://developer.amazon.com/amazonbot) |
 | `Amzn-User` | Amazon | User-triggered | [docs](https://developer.amazon.com/amazonbot) |

@@ -1,5 +1,5 @@
 # Meta-ExternalAgent (Meta, AI training)
-# Crawls the web to train Meta AI / Llama models.
+# Crawls for Meta's AI model training and to index content for Meta products, so a block reaches past training. Meta AI search has its own crawler, Meta-WebIndexer.
 
 # Block:
 User-agent: Meta-ExternalAgent

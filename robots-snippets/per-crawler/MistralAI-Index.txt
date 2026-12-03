@@ -1,5 +1,5 @@
 # MistralAI-Index (Mistral AI, AI search)
-# Indexes content for Mistral's search feature in Le Chat. Not used for model training.
+# Indexes content for Mistral search, which answers user questions in Vibe. Not used for model training.
 
 # Block:
 User-agent: MistralAI-Index

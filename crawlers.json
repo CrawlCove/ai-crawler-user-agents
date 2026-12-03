@@ -1,5 +1,5 @@
 {
-    "last_checked": "2026-11-12",
+    "last_checked": "2026-12-02",
     "source": "https://crawlcove.com/ai-crawler-user-agents",
     "crawlers": [
         {
@@ -7,7 +7,7 @@
             "operator": "OpenAI",
             "purpose": "training",
             "purpose_label": "AI training",
-            "note": "Crawls the web to train OpenAI foundation models (ChatGPT).",
+            "note": "Crawls content that may be used to train OpenAI's generative AI foundation models. Disallowing it tells OpenAI not to use your content for that training.",
             "docs": "https://developers.openai.com/api/docs/bots"
         },
         {
@@ -15,7 +15,7 @@
             "operator": "OpenAI",
             "purpose": "search",
             "purpose_label": "AI search",
-            "note": "Indexes pages to surface and link them in ChatGPT search. Not used for training.",
+            "note": "Surfaces and links pages in ChatGPT search. A site that blocks it is left out of ChatGPT search answers, though it can still appear as a navigational link.",
             "docs": "https://developers.openai.com/api/docs/bots"
         },
         {
@@ -23,7 +23,7 @@
             "operator": "OpenAI",
             "purpose": "user",
             "purpose_label": "User-triggered",
-            "note": "Fetches a page live when a ChatGPT user asks about it. Not used for training.",
+            "note": "Fetches a page when a ChatGPT user's request needs it, not as an automatic crawl. OpenAI says robots.txt rules may not apply because a user started the fetch.",
             "docs": "https://developers.openai.com/api/docs/bots"
         },
         {
@@ -47,7 +47,7 @@
             "operator": "Anthropic",
             "purpose": "search",
             "purpose_label": "AI search",
-            "note": "Indexes pages so Claude can cite them in answers.",
+            "note": "Crawls to improve the quality of Claude's search results. Blocking it stops Anthropic indexing your content for search.",
             "docs": "https://support.anthropic.com/en/articles/8896518"
         },
         {
@@ -63,7 +63,7 @@
             "operator": "Anthropic",
             "purpose": "training",
             "purpose_label": "AI training",
-            "note": "Legacy Anthropic training token, still worth disallowing for older configs.",
+            "note": "Not in Anthropic's crawler documentation, which lists three bots: ClaudeBot, Claude-SearchBot and Claude-User. Kept here so the checker still reads robots.txt files that name it.",
             "docs": "https://support.anthropic.com/en/articles/8896518"
         },
         {
@@ -71,8 +71,8 @@
             "operator": "Google",
             "purpose": "training",
             "purpose_label": "AI training",
-            "note": "Controls whether Google may use your content to train Gemini and to ground answers in the Gemini app and Vertex AI. Does NOT affect Google Search crawling or ranking.",
-            "docs": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers"
+            "note": "A robots.txt control token, not a crawler: it decides whether content Google crawls can train the foundation models behind Google's generative AI products and ground their answers outside Search. Does NOT affect inclusion or ranking in Google Search.",
+            "docs": "https://developers.google.com/crawling/docs/google-extended"
         },
         {
             "token": "Googlebot",
@@ -87,7 +87,7 @@
             "operator": "Microsoft",
             "purpose": "engine",
             "purpose_label": "Search engine",
-            "note": "The Bing Search crawler, and the way a site gets into Bing and therefore into Microsoft Copilot answers, which draw on the Bing index. Copilot has no separate AI crawler, so blocking Bingbot removes you from both.",
+            "note": "The Bing Search crawler, and the way a site gets into Bing and into Microsoft Copilot answers, which draw on the Bing index. Bing lists no separate Copilot crawler, so Bingbot is the robots.txt token that governs both.",
             "docs": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0"
         },
         {
@@ -119,7 +119,7 @@
             "operator": "Meta",
             "purpose": "training",
             "purpose_label": "AI training",
-            "note": "Crawls the web to train Meta AI / Llama models.",
+            "note": "Crawls for Meta's AI model training and to index content for Meta products, so a block reaches past training. Meta AI search has its own crawler, Meta-WebIndexer.",
             "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
         },
         {
@@ -127,7 +127,15 @@
             "operator": "Meta",
             "purpose": "user",
             "purpose_label": "User-triggered",
-            "note": "Fetches an individual link live when a Meta AI user asks about it. Not used for training.",
+            "note": "Fetches individual links at a user's request, including to help Meta's AI complete tasks on websites. Meta says it may bypass robots.txt because a person requested the fetch.",
+            "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
+        },
+        {
+            "token": "Meta-WebIndexer",
+            "operator": "Meta",
+            "purpose": "search",
+            "purpose_label": "AI search",
+            "note": "Indexes pages for Meta AI search, so Meta AI can cite and link them in its answers.",
             "docs": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/"
         },
         {
@@ -159,7 +167,7 @@
             "operator": "ByteDance (TikTok)",
             "purpose": "training",
             "purpose_label": "AI training",
-            "note": "Aggressive crawler collecting data for ByteDance AI models.",
+            "note": "ByteDance publishes no documentation for this crawler, so what it collects and whether it follows robots.txt cannot be confirmed from the operator.",
             "docs": null
         },
         {
@@ -167,7 +175,7 @@
             "operator": "Common Crawl",
             "purpose": "dataset",
             "purpose_label": "AI dataset",
-            "note": "Builds the open Common Crawl dataset that trains many LLMs. Blocking it removes you from a widely-reused corpus.",
+            "note": "Builds Common Crawl's open repository of web crawl data, which anyone can download and analyse. Blocking it keeps your site out of future crawls of that repository.",
             "docs": "https://commoncrawl.org/ccbot"
         },
         {
@@ -191,7 +199,7 @@
             "operator": "Mistral AI",
             "purpose": "search",
             "purpose_label": "AI search",
-            "note": "Indexes content for Mistral's search feature in Le Chat. Not used for model training.",
+            "note": "Indexes content for Mistral search, which answers user questions in Vibe. Not used for model training.",
             "docs": "https://docs.mistral.ai/robots"
         },
         {
@@ -199,7 +207,7 @@
             "operator": "Mistral AI",
             "purpose": "user",
             "purpose_label": "User-triggered",
-            "note": "Fetches a page live when a Le Chat user asks about it. Not used for training or indexing.",
+            "note": "Fetches a page live when a Vibe user asks about it. Not used for training or indexing.",
             "docs": "https://docs.mistral.ai/robots"
         },
         {
@@ -207,7 +215,7 @@
             "operator": "You.com",
             "purpose": "search",
             "purpose_label": "AI search",
-            "note": "Crawls and indexes pages for You.com's AI-powered search engine and summaries.",
+            "note": "Crawls and indexes pages for the You.com search engine.",
             "docs": "https://docs.you.com/youbot"
         }
     ]

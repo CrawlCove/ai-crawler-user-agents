@@ -1,5 +1,5 @@
 # ChatGPT-User (OpenAI, User-triggered)
-# Fetches a page live when a ChatGPT user asks about it. Not used for training.
+# Fetches a page when a ChatGPT user's request needs it, not as an automatic crawl. OpenAI says robots.txt rules may not apply because a user started the fetch.
 
 # Block:
 User-agent: ChatGPT-User

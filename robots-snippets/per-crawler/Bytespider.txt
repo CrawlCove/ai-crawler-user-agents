@@ -1,5 +1,5 @@
 # Bytespider (ByteDance (TikTok), AI training)
-# Aggressive crawler collecting data for ByteDance AI models.
+# ByteDance publishes no documentation for this crawler, so what it collects and whether it follows robots.txt cannot be confirmed from the operator.
 
 # Block:
 User-agent: Bytespider

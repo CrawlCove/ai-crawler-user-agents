@@ -1,5 +1,5 @@
 # Meta-ExternalFetcher (Meta, User-triggered)
-# Fetches an individual link live when a Meta AI user asks about it. Not used for training.
+# Fetches individual links at a user's request, including to help Meta's AI complete tasks on websites. Meta says it may bypass robots.txt because a person requested the fetch.
 
 # Block:
 User-agent: Meta-ExternalFetcher

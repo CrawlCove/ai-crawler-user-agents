@@ -1,0 +1,10 @@
+# Meta-WebIndexer (Meta, AI search)
+# Indexes pages for Meta AI search, so Meta AI can cite and link them in its answers.
+
+# Block:
+User-agent: Meta-WebIndexer
+Disallow: /
+
+# Or allow:
+# User-agent: Meta-WebIndexer
+# Allow: /

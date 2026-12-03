@@ -1,5 +1,5 @@
 # Claude-SearchBot (Anthropic, AI search)
-# Indexes pages so Claude can cite them in answers.
+# Crawls to improve the quality of Claude's search results. Blocking it stops Anthropic indexing your content for search.
 
 # Block:
 User-agent: Claude-SearchBot

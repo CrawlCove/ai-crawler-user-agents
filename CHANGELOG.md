@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0, 2026-12-03
+
+- Added `Meta-WebIndexer`, Meta's AI search crawler, to `crawlers.json`, its own snippet and the three grouped rule sets that name AI search crawlers. 27 tokens now.
+- Notes rewritten to match each operator's documentation as checked on 2 December 2026. Main changes: `Meta-ExternalAgent` also indexes content for Meta products, so a block reaches past training; `Meta-ExternalFetcher` and `ChatGPT-User` may not follow robots.txt because a person started the fetch; `Google-Extended` is a robots.txt token, not a crawler; `Bytespider` has no operator documentation, so the old description of what it collects is gone; Mistral's search and user fetches now name Vibe.
+- `Google-Extended` links to Google's own page for the token.
+
 ## 1.0.0, 2026-11-29
 
 First release.

@@ -1,5 +1,5 @@
 # MistralAI-User (Mistral AI, User-triggered)
-# Fetches a page live when a Le Chat user asks about it. Not used for training or indexing.
+# Fetches a page live when a Vibe user asks about it. Not used for training or indexing.
 
 # Block:
 User-agent: MistralAI-User

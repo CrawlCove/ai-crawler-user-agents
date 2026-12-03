@@ -1,5 +1,5 @@
 # YouBot (You.com, AI search)
-# Crawls and indexes pages for You.com's AI-powered search engine and summaries.
+# Crawls and indexes pages for the You.com search engine.
 
 # Block:
 User-agent: YouBot

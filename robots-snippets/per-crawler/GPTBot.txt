@@ -1,5 +1,5 @@
 # GPTBot (OpenAI, AI training)
-# Crawls the web to train OpenAI foundation models (ChatGPT).
+# Crawls content that may be used to train OpenAI's generative AI foundation models. Disallowing it tells OpenAI not to use your content for that training.
 
 # Block:
 User-agent: GPTBot

@@ -1,4 +1,4 @@
-# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-11-12)
+# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-02)
 # Blocks training and dataset crawlers, and says in so many words that AI search
 # and user-triggered fetchers are welcome.
 
@@ -21,6 +21,7 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 User-agent: Meta-ExternalFetcher
+User-agent: Meta-WebIndexer
 User-agent: Amzn-SearchBot
 User-agent: Amzn-User
 User-agent: DuckAssistBot

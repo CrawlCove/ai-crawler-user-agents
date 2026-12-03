@@ -1,5 +1,5 @@
 # CCBot (Common Crawl, AI dataset)
-# Builds the open Common Crawl dataset that trains many LLMs. Blocking it removes you from a widely-reused corpus.
+# Builds Common Crawl's open repository of web crawl data, which anyone can download and analyse. Blocking it keeps your site out of future crawls of that repository.
 
 # Block:
 User-agent: CCBot
