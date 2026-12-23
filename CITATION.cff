@@ -6,8 +6,8 @@ authors:
   - family-names: Jones
     given-names: Lewis
     affiliation: Crawl Cove
-version: 1.0.0
-date-released: 2026-11-29
+version: 1.2.0
+date-released: 2026-12-23
 license: CC-BY-4.0
 repository-code: "https://github.com/CrawlCove/ai-crawler-user-agents"
 url: "https://crawlcove.com/blog/how-many-uk-websites-block-ai-crawlers"

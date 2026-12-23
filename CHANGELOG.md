@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0, 2026-12-23
+
+- Added `browser_agents` to `crawlers.json`: `Claude-Agent`, `Google-Agent` and ChatGPT agent, with how to recognise each one. They act for a person, so they are not in the robots.txt snippets.
+- The `crawlers` array keeps its shape: still 27 tokens, no notes changed.
+- Every entry re-checked against its operator's documentation on 23 December 2026.
+
 ## 1.1.0, 2026-12-03
 
 - Added `Meta-WebIndexer`, Meta's AI search crawler, to `crawlers.json`, its own snippet and the three grouped rule sets that name AI search crawlers. 27 tokens now.

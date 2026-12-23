@@ -1,5 +1,5 @@
 {
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-23",
     "source": "https://crawlcove.com/ai-crawler-user-agents",
     "crawlers": [
         {
@@ -217,6 +217,32 @@
             "purpose_label": "AI search",
             "note": "Crawls and indexes pages for the You.com search engine.",
             "docs": "https://docs.you.com/youbot"
+        }
+    ],
+    "browser_agents": [
+        {
+            "token": "Claude-Agent",
+            "name": "Claude-Agent",
+            "operator": "Anthropic",
+            "note": "A browser hosted by Anthropic that completes tasks a Claude user asks for. It sends a normal Chrome user agent with Claude-Agent added.",
+            "verify": "Match the token, then check the address against the list at claude.com/.well-known/sail, because anyone can send the same user agent.",
+            "docs": "https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf"
+        },
+        {
+            "token": "Google-Agent",
+            "name": "Google-Agent",
+            "operator": "Google",
+            "note": "Agents hosted by Google that open pages and take actions when a user asks. Google says its user-triggered fetchers generally ignore robots.txt rules.",
+            "verify": "Match the token, then check the address against Google's user-triggered-agents.json.",
+            "docs": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent"
+        },
+        {
+            "token": null,
+            "name": "ChatGPT agent",
+            "operator": "OpenAI",
+            "note": "The cloud browser ChatGPT uses to act for a user. OpenAI's guide names no user-agent token for it, so an ordinary access log may not tell it from a person.",
+            "verify": "Signed requests carry a Signature-Agent header set to \"https://chatgpt.com\". Your CDN or firewall can check the signature.",
+            "docs": "https://help.openai.com/en/articles/11845367-chatgpt-agent-allowlisting"
         }
     ]
 }

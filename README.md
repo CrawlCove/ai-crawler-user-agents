@@ -6,7 +6,7 @@ A maintained **list of AI crawler user agents** as JSON, with ready-made robots.
 
 Two things in one place:
 
-1. **A list of 27 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Last checked against that documentation on 2026-12-02.
+1. **A list of 27 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Three browser agents are listed separately. Last checked against that documentation on 2026-12-23.
 2. **Per-site results from a study of UK websites** (`data/uk-top-1000-2026-10.csv`): for the 1,000 most visited `.co.uk` domains, whether robots.txt allows or blocks 16 AI crawlers, what the site's firewall did when 11 of them asked for the homepage, and whether the site serves an llms.txt file.
 
 ## What was measured
@@ -59,6 +59,18 @@ Full detail: [METHOD.md](METHOD.md) and [DATA-DICTIONARY.md](DATA-DICTIONARY.md)
 
 The same list, with a note on each crawler, is on the site: [AI crawler user agents](https://crawlcove.com/ai-crawler-user-agents?utm_source=github&utm_medium=referral&utm_campaign=ai-crawler-user-agents).
 
+## Browser agents
+
+A browser agent opens your pages because a person asked an assistant to do something. It is not a crawler, so it has its own table and is left out of the robots.txt snippets.
+
+| User-agent token | Operator | How to recognise it | Operator's documentation |
+|---|---|---|---|
+| `Claude-Agent` | Anthropic | Match the token, then check the address against the list at claude.com/.well-known/sail, because anyone can send the same user agent. | [docs](https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf) |
+| `Google-Agent` | Google | Match the token, then check the address against Google's user-triggered-agents.json. | [docs](https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent) |
+| ChatGPT agent (no token) | OpenAI | Signed requests carry a Signature-Agent header set to "https://chatgpt.com". Your CDN or firewall can check the signature. | [docs](https://help.openai.com/en/articles/11845367-chatgpt-agent-allowlisting) |
+
+In `crawlers.json` these are under `browser_agents`.
+
 ## Use it
 
 ```sh
@@ -85,7 +97,7 @@ A robots.txt rule is a request. Whether a crawler is let through also depends on
 
 | File | Contents |
 |---|---|
-| `crawlers.json` | The crawlers: token, operator, purpose, note, documentation link |
+| `crawlers.json` | `crawlers`: token, operator, purpose, note, documentation link. `browser_agents`: token, operator, note, how to recognise it, documentation link |
 | `robots-snippets/` | Allow and block rules, by group and per crawler |
 | `data/uk-top-1000-2026-10.csv` | The study data, one row per site |
 | `DATA-DICTIONARY.md` | Every column and every value |
