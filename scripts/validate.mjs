@@ -23,5 +23,10 @@ if (rows[0].split(',').length !== 33) problems.push('CSV header does not have 33
 for (const col of rows[0].split(',').filter((h) => h.startsWith('robots_') && h !== 'robots_txt')) {
   if (!seen.has(col.slice(7))) problems.push(`${col}: crawler is not in crawlers.json`)
 }
+for (const name of ['block-ai-training', 'allow-ai-search-block-training', 'block-ai-training-and-search']) {
+  const blocked = readFileSync(`robots-snippets/${name}.txt`, 'utf8').split('Allow: /')[0]
+  const wanted = ['__usage_ai-training', ...crawlers.filter((c) => ['training', 'dataset'].includes(c.purpose)).map((c) => c.token)]
+  for (const token of wanted) if (!blocked.includes(`User-agent: ${token}\n`)) problems.push(`${name}.txt does not block ${token}`)
+}
 if (problems.length) { console.error(problems.join('\n')); process.exit(1) }
 console.log(`ok: ${crawlers.length} crawlers, ${browser_agents.length} browser agents, ${rows.length - 1} CSV rows`)
