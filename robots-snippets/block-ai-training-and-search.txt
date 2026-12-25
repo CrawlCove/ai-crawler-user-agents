@@ -1,4 +1,4 @@
-# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-02)
+# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-25)
 # Blocks AI training, AI dataset, AI search index and user-triggered AI fetchers.
 # Googlebot and Bingbot are not named. Note that Microsoft Copilot reads the Bing index.
 
@@ -26,4 +26,9 @@ User-agent: MistralAI-Training
 User-agent: MistralAI-Index
 User-agent: MistralAI-User
 User-agent: YouBot
+Disallow: /
+
+# Shared AI training opt-out, a preference and not a crawler. Keep the names above too:
+# not every company reads this line yet. See "The shared training line" in the README.
+User-agent: __usage_ai-training
 Disallow: /

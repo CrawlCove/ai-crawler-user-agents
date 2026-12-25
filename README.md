@@ -6,7 +6,7 @@ A maintained **list of AI crawler user agents** as JSON, with ready-made robots.
 
 Two things in one place:
 
-1. **A list of 27 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Three browser agents are listed separately. Last checked against that documentation on 2026-12-23.
+1. **A list of 27 AI crawler user agents** (`crawlers.json`): the robots.txt token, the operator, what the crawler is for (AI training, AI dataset, AI search, user-triggered fetch, search engine or ad validation) and a link to the operator's own documentation. Three browser agents are listed separately. Last checked against that documentation on 2026-12-25.
 2. **Per-site results from a study of UK websites** (`data/uk-top-1000-2026-10.csv`): for the 1,000 most visited `.co.uk` domains, whether robots.txt allows or blocks 16 AI crawlers, what the site's firewall did when 11 of them asked for the homepage, and whether the site serves an llms.txt file.
 
 ## What was measured
@@ -90,6 +90,26 @@ Ready-made robots.txt rules are in [`robots-snippets/`](robots-snippets):
 | `block-ai-training-and-search.txt` | Blocks every AI crawler in the list. Googlebot and Bingbot are not named. |
 | `allow-all-ai-crawlers.txt` | Names every AI crawler and allows it. |
 | `per-crawler/<token>.txt` | Block and allow rules for one crawler. |
+
+### The shared training line
+
+The three files that block training also carry this group:
+
+```
+User-agent: __usage_ai-training
+Disallow: /
+```
+
+No crawler has that name. It states one preference about AI training, which each company applies to itself. Who reads it, as of 25 December 2026:
+
+| Company | Reads the line | What overrides it |
+|---|---|---|
+| [Anthropic](https://support.claude.com/en/articles/8896518) | Since 30 October 2026, rolling out over time | A rule that names `ClaudeBot` |
+| [Microsoft](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/) | From 1 February 2027 | An `ai-training` tag on the page |
+| [Google](https://developers.google.com/search/blog/2026/10/ai-training-control) | Planned for early 2027 | A rule that names `Google-Extended` |
+| [OpenAI](https://openai.com/index/helping-websites-express-ai-training-preferences/) | Promised, no date given | Not published |
+
+Keep the named crawlers as well, because the line does not cover everybody. A `User-agent: *` group does not count as this preference, according to the [IETF draft](https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/) that defines it.
 
 A robots.txt rule is a request. Whether a crawler is let through also depends on the firewall, which is what the study's live test measures. To see both layers for one site, use the [AI Crawler Access Checker](https://crawlcove.com/tools/ai-crawler-access-checker?utm_source=github&utm_medium=referral&utm_campaign=ai-crawler-user-agents).
 

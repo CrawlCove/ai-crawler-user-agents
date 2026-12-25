@@ -1,4 +1,4 @@
-# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-02)
+# Source: https://github.com/CrawlCove/ai-crawler-user-agents (list last checked 2026-12-25)
 # Blocks crawlers that collect pages for AI model training and AI datasets.
 # AI search and user-triggered fetchers are not named, so they keep their normal access.
 
@@ -12,4 +12,9 @@ User-agent: Amazonbot
 User-agent: Bytespider
 User-agent: CCBot
 User-agent: MistralAI-Training
+Disallow: /
+
+# Shared AI training opt-out, a preference and not a crawler. Keep the names above too:
+# not every company reads this line yet. See "The shared training line" in the README.
+User-agent: __usage_ai-training
 Disallow: /

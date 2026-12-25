@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0, 2026-12-25
+
+- The three snippets that block AI training now also carry the shared opt-out, `User-agent: __usage_ai-training`. The README says which companies read it and from when.
+- `scripts/validate.mjs` checks that every training and dataset token is in those snippets.
+- Every entry re-checked against its operator's documentation on 25 December 2026. No token changed.
+
 ## 1.2.0, 2026-12-23
 
 - Added `browser_agents` to `crawlers.json`: `Claude-Agent`, `Google-Agent` and ChatGPT agent, with how to recognise each one. They act for a person, so they are not in the robots.txt snippets.
